@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&family=Playfair+Display:wght@600&display=swap');
+
+:root{
+--bg:#0c0c0f;
+--card:#16161c;
+--gold:#d4af37;
+--text:#ffffff;
+--muted:#aaaaaa;
+}
+
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+body{
+font-family:Poppins;
+background:linear-gradient(180deg,#0c0c0f,#070709);
+color:var(--text);
+}
+
+/* NAVBAR */
+
+.navbar{
+position:sticky;
+top:0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 70px;
+background:rgba(10,10,15,0.8);
+backdrop-filter:blur(12px);
+border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+.logo{
+font-family:'Playfair Display';
+font-size:1.7rem;
+color:var(--gold);
+}
+
+.navbar a{
+margin-left:25px;
+color:var(--muted);
+text-decoration:none;
+transition:0.3s;
+}
+
+.navbar a:hover{
+color:white;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+padding:120px 80px;
+background:radial-gradient(circle at top,#1b1b22,#0c0c0f);
+}
+
+.hero h1{
+font-family:'Playfair Display';
+font-size:4rem;
+line-height:1.2;
+}
+
+.hero span{
+color:var(--gold);
+}
+
+.hero p{
+margin:20px 0;
+color:var(--muted);
+max-width:500px;
+}
+
+/* BUTTON */
+
+.cta{
+padding:14px 36px;
+border-radius:30px;
+border:1px solid var(--gold);
+color:var(--gold);
+background:transparent;
+cursor:pointer;
+transition:0.4s;
+}
+
+.cta:hover{
+background:var(--gold);
+color:black;
+}
+
+/* PRODUCTS */
+
+.products{
+padding:80px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;
+}
+
+/* PRODUCT CARD */
+
+.card{
+background:var(--card);
+padding:20px;
+border-radius:20px;
+text-align:center;
+transition:0.4s;
+box-shadow:0 20px 40px rgba(0,0,0,0.6);
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 40px 80px rgba(0,0,0,0.9);
+}
+
+/* SAME IMAGE SIZE */
+
+.card img{
+width:100%;
+height:260px;
+object-fit:cover;
+border-radius:15px;
+margin-bottom:15px;
+}
+
+/* PRODUCT TEXT */
+
+.card h3{
+font-size:1.1rem;
+margin-bottom:6px;
+}
+
+.card p{
+color:var(--gold);
+margin-bottom:12px;
+}
+
+/* CART */
+
+.cart{
+padding:120px 80px;
+}
+
+.cart div{
+background:var(--card);
+padding:15px;
+border-radius:12px;
+margin-bottom:10px;
+}
+
+/* FOOTER */
+
+.footer{
+text-align:center;
+padding:40px;
+color:var(--muted);
+border-top:1px solid rgba(255,255,255,0.05);
+}
